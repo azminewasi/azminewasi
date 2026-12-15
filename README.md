@@ -2,35 +2,37 @@
 
 ---
 <h3 align="center">
-Machine Learning Researcher</br> 
-(Grounding-Reasoning-Interpretability; Agents, Alignment & Safety; AI for Health and Science)
-</br>
-Explorer | Looking for Research Internships
+PhD Student in People-Centred AI, University of Surrey<br>
+Grounding · Reasoning · Interpretability · Multimodal Models · Healthcare<br>
+Open to Research Internships
 </h3>
 
-<div align=center>
-  
- [![website](https://img.shields.io/badge/-Website-blue?style=flat-square&logo=rss&color=1f1f15)](https://azminewasi.github.io) 
- [![linkedin](https://img.shields.io/badge/LinkedIn-%320beff?style=flat-square&logo=linkedin&color=1f1f18)](https://www.linkedin.com/in/azmine-toushik-wasi/) 
- [![kaggle](https://img.shields.io/badge/Kaggle-%2320beff?style=flat-square&logo=kaggle&color=1f1f1f)](https://www.kaggle.com/azminetoushikwasi) 
- [![google-scholar](https://img.shields.io/badge/Google%20Scholar-%2320beff?style=flat-square&logo=google-scholar&color=1f1f18)](https://scholar.google.com/citations?user=X3gRvogAAAAJ&hl=en)
- [![arxiv](https://img.shields.io/badge/arXiv-%2320beff?style=flat-square&amp;logo=arxiv&amp;color=1f1f15)](https://arxiv.org/a/wasi_a_1.html)
- [![twitter](https://img.shields.io/badge/Twitter-%2320beff?style=flat-square&amp;logo=twitter&amp;color=1f1f15)](https://twitter.com/AzmineWasi)
- [![ORCID](https://img.shields.io/badge/ORCID-%2320beff?style=flat-square&amp;logo=orcid&amp;color=1f1f15)](https://orcid.org/my-orcid?orcid=0000-0001-9509-5804)
-  
+<div align="center">
+
+[![website](https://img.shields.io/badge/-Website-blue?style=flat-square&logo=rss&color=1f1f15)](https://azminewasi.github.io)
+[![linkedin](https://img.shields.io/badge/LinkedIn-%320beff?style=flat-square&logo=linkedin&color=1f1f18)](https://www.linkedin.com/in/azmine-toushik-wasi/)
+[![kaggle](https://img.shields.io/badge/Kaggle-%2320beff?style=flat-square&logo=kaggle&color=1f1f1f)](https://www.kaggle.com/azminetoushikwasi)
+[![google-scholar](https://img.shields.io/badge/Google%20Scholar-%2320beff?style=flat-square&logo=google-scholar&color=1f1f18)](https://scholar.google.com/citations?user=X3gRvogAAAAJ&hl=en)
+[![arxiv](https://img.shields.io/badge/arXiv-%2320beff?style=flat-square&logo=arxiv&color=1f1f15)](https://arxiv.org/a/wasi_a_1.html)
+[![twitter](https://img.shields.io/badge/Twitter-%2320beff?style=flat-square&logo=twitter&color=1f1f15)](https://twitter.com/AzmineWasi)
+[![ORCID](https://img.shields.io/badge/ORCID-%2320beff?style=flat-square&logo=orcid&color=1f1f15)](https://orcid.org/0000-0001-9509-5804)
+
 </div>
 
 ---
-## 👨 [**About**](https://azminewasi.github.io/index.html) :
-- My research is dedicated to developing **human-centric, safe, reliable, robust, efficient, and capable** machine learning systems. Over the past few years, my work has moved toward a single goal: building human-centric AI systems that strengthen healthcare access (bio/medical, clinical, and mental/psychological) and quality. To reach this goal, I am developing myself along three interconnected directions:
-   - **Generative Multimodal AI, Reasoning, Alignment, and Agents:** Designing agentic LLM and VLM systems that perform structured reasoning, adaptive planning and agency, and context-aware decision support, for both decision support and patient-facing communication.
-   - **Computational Biology and Health Informatics:** Developing data-driven methods that integrate biological, chemical, and clinical evidence, detect mechanistic patterns, and generate clinically actionable insights grounded in scientific foundations.
-   - **Human-Computer/AI Interaction (HCI/HAI):** Ensuring measurable safety, alignment, reliability, interpretability, and fairness in ML models, and enabling effective human-AI interaction across multilingual, multicultural, and low-resource settings, especially in high-stakes domains.
-- **I am actively seeking a PhD or MScR position beginning in Fall 2026 or Spring 2027** to continue research in one or more of these directions.
-- My work has been published in venues such as **ICLR (A\*), ICML (A\*), ACL (A\*), WWW (A\*), FAccT, CSCW (A), IEEE BHI (A\*), ACCV, DASFAA, IISE, and COLING**, and related workshops at **NeurIPS, ICLR, AAAI, ICML, ACL, EMNLP,** and **CHI**.
-- I regularly review for major AI/ML conferences and journals, including **ICML (Gold Reviewer 2026), ICLR, NeurIPS, UAI, AAAI, T-PAMI, ACL, EMNLP, *ACL ARR, CHI, and CSCW**.
+## 👨 [**About**](https://azminewasi.github.io/index.html)
 
-  
+I am a PhD student at the University of Surrey ([CVSSP](https://www.surrey.ac.uk/centre-vision-speech-signal-processing/postgraduate-research-study), [PAI](https://www.surrey.ac.uk/artificial-intelligence)), advised by [Sara Atito](https://scholar.google.com/citations?user=1oHnCf0AAAAJ&hl=en) and [Muhammad Awais](https://scholar.google.com/citations?user=X_oK7kQAAAAJ&hl=en). I work on **reliable and transparent multimodal foundation models** for life science, health and other sensitive domains:
+
+- **Grounding:** tying answers to evidence through pre-training, retrieval and hallucination detection.
+- **Reasoning, agency and alignment:** faithful, calibrated reasoning (e.g., visual, spatial, logical and medical), tool use and safe agents.
+- **Interpretability:** mechanistic and causal interpretability, to understand what LLMs and VLMs represent, rely on and get wrong.
+
+My work has appeared at **ICLR, ICML, NeurIPS, ACL, EMNLP, AACL-IJCNLP, WWW, FAccT, CSCW, AIED, COLING** and in **TMLR**, with workshop papers at NeurIPS, ICLR, AAAI, ICML, ACL, EMNLP and CHI.
+
+I review for ICML (Gold Reviewer 2026), ICLR, NeurIPS, UAI, AAAI, T-PAMI, ACL, EMNLP, ACL ARR, CHI and CSCW.
+
+
 ## 📑 **Selected Research Experiences** :
 - Visiting Researcher, MBZUAI | April, 2026 - Present
 - Research Collab., Qatar Computing Research Institute | August, 2025 - Present
